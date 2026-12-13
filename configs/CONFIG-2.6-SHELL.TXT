@@ -1,0 +1,4 @@
+KernelFileName=mass0:LINUX/kernel-2.6.35.4/vmlinux_v11.gz
+InitrdFileName=mass0:LINUX/kernel-2.6.35.4/initrd_v11.gz
+KernelParameter=
+Auto Boot=4

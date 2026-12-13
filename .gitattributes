@@ -1,0 +1,7 @@
+# Everything here is built and tested with LF line endings. The initrd's
+# /bin/sh is BusyBox msh, which fails on CRLF, and build.ps1 refuses to build
+# if src\*.sh or tools\*.sh contain CR.
+* text=auto eol=lf
+
+*.GZ binary
+*.BIN binary

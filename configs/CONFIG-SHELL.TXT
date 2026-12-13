@@ -1,0 +1,4 @@
+KernelFileName=mass0:PS2NS/VMLINUX.GZ
+InitrdFileName=mass0:PS2NS/INITRD-SHELL.GZ
+KernelParameter=ramdisk_size=16384 cdrom=/dev/sda1 newroot=/cdrom/PS2NS/DISC.BIN
+Auto Boot=4
